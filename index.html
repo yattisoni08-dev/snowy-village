@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snowy Village Pop-up</title>
+<meta name="description" content="A papercraft pop-up snowy village you can walk around. Arrows/WASD to walk, click to fold it flat.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Snowy Village Pop-up">
+<meta property="og:description" content="A papercraft pop-up snowy village you can walk around. Arrows/WASD to walk, click to fold it flat.">
+<meta property="og:url" content="https://yattisoni08-dev.github.io/snowy-village/">
+<meta property="og:image" content="https://yattisoni08-dev.github.io/snowy-village/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Snowy Village Pop-up">
+<meta name="twitter:description" content="A papercraft pop-up snowy village you can walk around.">
+<meta name="twitter:image" content="https://yattisoni08-dev.github.io/snowy-village/og.jpg">
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #dfe3ea; }
+  canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+  .hint { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); font: italic 14px/1.3 Georgia, 'Times New Roman', serif;
+          color: #fdf8ee; opacity: .9; letter-spacing: .03em; pointer-events: none; text-shadow: 0 1px 3px #3c4a6a; }
+</style>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js", "papercraft/": "./" } }</script>
+</head>
+<body>
+<div class="hint" id="hint">arrows / WASD to walk - click to fold the village flat - drag to look around</div>
+<script type="module" src="./scene.js"></script>
+</body>
+</html>
